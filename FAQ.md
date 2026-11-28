@@ -1,18 +1,29 @@
 # Budget: questions and answers
 
-Budget is a Mac app for seeing where your money goes. You bring in files from your bank and card, and it sorts your spending, tracks a monthly budget, finds your subscriptions and estimates your net worth. Everything stays on your Mac.
+Budget is an app for Mac and Windows for seeing where your money goes. You bring in files from your bank and card, and it sorts your spending, tracks a monthly budget, finds your subscriptions and estimates your net worth. Everything stays on your computer.
 
-**Jump to:** [Installing](#installing) · [Getting started](#getting-started) · [Importing](#importing-your-money) · [Categories and rules](#categories-and-rules) · [Budget](#the-budget) · [Bills and subscriptions](#bills-and-subscriptions) · [Net worth and the future](#net-worth-and-the-future) · [Investments](#investments) · [Your data and privacy](#your-data-and-privacy) · [Updating and removing](#updating-and-removing) · [Problems](#when-something-looks-wrong)
+**Jump to:** [Installing](#installing) · [Getting started](#getting-started) · [Importing](#importing-your-money) · [Categories and rules](#categories-and-rules) · [Budget](#the-budget) · [Bills and subscriptions](#bills-and-subscriptions) · [Net worth and the future](#net-worth-and-the-future) · [Investments](#investments) · [Your data and privacy](#your-data-and-privacy) · [Updating and removing](#updating-and-removing) · [Problems and bug reports](#when-something-looks-wrong)
 
 ---
 
 ## Installing
 
-### Where do I get it?
-Open the **Releases** page of this repository and download **Budget.dmg** from the newest release. It works on macOS 12 (Monterey) or newer, on both Apple silicon and Intel Macs.
+### Which file do I download?
+Open the **Releases** page of this repository and pick the file for your computer from the newest release:
 
-### How do I install it?
-1. Open **Budget.dmg**.
+| Your computer | Download |
+|---|---|
+| Mac with Apple silicon (M1, M2, M3, M4 or newer) | **Budget-Mac-AppleSilicon.dmg** |
+| Mac with an Intel processor | **Budget-Mac-Intel.dmg** |
+| Windows 10 or 11 PC | **Budget-Windows-Setup.exe** |
+
+Macs need macOS 12 (Monterey) or newer.
+
+### How do I know which Mac I have?
+Choose **Apple menu → About This Mac**. If it lists a **Chip** such as "Apple M2", get the Apple silicon download. If it lists a **Processor** such as "Intel Core i5", get the Intel download.
+
+### How do I install it on a Mac?
+1. Open the **.dmg** file you downloaded.
 2. Drag **Budget** onto the **Applications** folder in the window that opens.
 3. Eject the Budget disk in Finder's sidebar.
 4. Open Budget from your Applications folder.
@@ -30,15 +41,25 @@ That's expected the first time. Budget isn't sold through Apple, so it isn't not
 1. In Applications, Control-click (or right-click) **Budget** and choose **Open**.
 2. Choose **Open** again in the warning.
 
-### It says the app "is damaged and can't be opened."
+### My Mac says the app "is damaged and can't be opened."
 This happens if the download was flagged in a way the steps above don't clear. Open **Terminal** and run this, then open Budget again:
 
 ```
 xattr -dr com.apple.quarantine /Applications/Budget.app
 ```
 
+If it still won't open, check you downloaded the right file for your Mac's chip.
+
+### How do I install it on Windows?
+1. Open **Budget-Windows-Setup.exe**.
+2. If Windows shows **"Windows protected your PC"**, choose **More info**, then **Run anyway**. This appears because Budget isn't sold through Microsoft. You only see it once.
+3. Budget installs by itself (no administrator password needed) and opens when it's done. It adds Budget to the Start menu and the desktop.
+
+### Is the Windows version the same as the Mac one?
+Yes. It's the same app with the same pages and features, and your data file works on either. The only differences are the usual ones between a Mac and a PC, like using **Ctrl** where a Mac uses **Command**.
+
 ### Do I need an account, a subscription or an internet connection?
-No account and no subscription. The app works offline. The internet is only used to look up stock prices if you track investments.
+No account and no subscription, and nothing else to install. The app works offline. The internet is only used to look up stock prices if you track investments.
 
 ---
 
@@ -71,7 +92,7 @@ The sidebar is grouped by time:
 | **Learn** | Library | Short, plain-language articles on budgeting, saving and investing. |
 
 ### Can I change between light and dark mode?
-Yes: **Settings → Appearance**. **Automatic** follows your Mac.
+Yes: **Settings → Appearance**. **Automatic** follows your Mac or Windows setting.
 
 ---
 
@@ -225,16 +246,19 @@ Add it under **High-yield savings and cash** with its balance and rate. Interest
 ## Your data and privacy
 
 ### Where is my data?
-Only on your Mac, in your user folder at `~/Library/Application Support/Budget/data.json`. Nothing is sent to a server, and there's no account. The only thing that ever leaves your Mac is stock ticker symbols, to look up prices.
+Only on your computer. Nothing is sent to a server, and there's no account. The only thing that ever leaves your computer is stock ticker symbols, to look up prices.
+
+- **Mac:** `~/Library/Application Support/Budget/data.json` (in your user folder)
+- **Windows:** `%APPDATA%\Budget\data.json` (paste `%APPDATA%\Budget` into File Explorer's address bar to open it)
 
 ### Is it backed up?
-The app keeps one copy per day for the last 14 days in `~/Library/Application Support/Budget/backups`. Your Mac's Time Machine backups include it too. You can also choose **Settings → Save a backup** to save a copy anywhere you like.
+The app keeps one copy per day for the last 14 days, in a `backups` folder next to `data.json`. Your computer's own backups (Time Machine, or File History on Windows) include it too. You can also choose **Settings → Save a backup** to save a copy anywhere you like.
 
 ### How do I restore a backup?
-**Settings → Restore a backup**, then pick a backup file. To use one of the automatic daily copies, open the `backups` folder above in Finder (in Finder choose **Go → Go to Folder** and paste the path).
+**Settings → Restore a backup**, then pick a backup file. To use one of the automatic daily copies, go to the `backups` folder (see [Where is my data?](#where-is-my-data)).
 
-### Can I move my data to another Mac?
-Yes. Save a backup on the old Mac, install Budget on the new one, and restore it there.
+### Can I move my data to another computer?
+Yes, even between a Mac and a PC. Save a backup on the old computer, install Budget on the new one, and restore it there.
 
 ### Can I get my transactions out?
 **Transactions → Export CSV** saves the transactions currently shown, with their categories, notes and tags. It opens in Numbers or Excel.
@@ -247,15 +271,19 @@ Yes. Save a backup on the old Mac, install Budget on the new one, and restore it
 ## Updating and removing
 
 ### How do I update?
-Download the newest **Budget.dmg** from Releases and drag Budget into Applications again, choosing **Replace**. Your data lives separately, so it stays exactly as it was. The app doesn't update itself.
+Download the newest installer for your computer from Releases and install it the same way.
+- **Mac:** drag Budget into Applications again and choose **Replace**.
+- **Windows:** run the new **Budget-Windows-Setup.exe**. It replaces the old version.
+
+Your data lives separately, so it stays exactly as it was. The app doesn't update itself.
 
 ### Which version do I have?
-In Finder, select Budget in Applications and choose **File → Get Info**.
+- **Mac:** in Finder, select Budget in Applications and choose **File → Get Info**.
+- **Windows:** **Settings → Apps → Installed apps**, then find Budget.
 
 ### How do I uninstall?
-Drag Budget from Applications to the Trash. To remove your data too, delete the folder `~/Library/Application Support/Budget`.
-
----
+- **Mac:** drag Budget from Applications to the Trash. To remove your data too, delete the folder `~/Library/Application Support/Budget`.
+- **Windows:** **Settings → Apps → Installed apps → Budget → Uninstall**. To remove your data too, delete the folder `%APPDATA%\Budget`.
 
 ## When something looks wrong
 
@@ -271,5 +299,15 @@ Only PDFs with real text work; a scanned image of a statement can't be read. Try
 ### It says "Your saved data could not be read, so saving is paused."
 The app stopped saving to protect your data. Go to **Settings → Restore a backup** and pick the most recent daily copy from the `backups` folder.
 
+### How do I report a bug?
+1. Choose **Report a bug** at the bottom of the sidebar, on the page where it happened.
+2. Say what you did and what went wrong, and what you expected instead. If the app noticed an error message, you can include it.
+3. Choose **Save report**. Reports are kept on your computer until you send them.
+4. Go to **Settings → Bug reports** and choose **Email reports**. The app saves a file of your reports and opens your mail app with an email ready to send. Attach the file you just saved, then send it.
+
+**Download file** saves the reports without emailing them, if you'd rather send them another way. If no mail app opens, email that file to the address shown in Settings.
+
+A report only holds what you wrote, the page, the app version, your computer's system and any error messages you chose to include. Never your transactions, amounts or accounts.
+
 ### Something else?
-Open an issue on this repository and describe what you saw. Please don't attach your real bank files or screenshots with account numbers.
+Use **Report a bug**, or open an issue on this repository and describe what you saw. Please don't attach your real bank files or screenshots with account numbers.

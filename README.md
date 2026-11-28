@@ -1,20 +1,29 @@
 # Budget
 
-A private budgeting app for your Mac. Import files from your bank and cards, and Budget sorts your spending, keeps a monthly budget, finds your subscriptions and estimates your net worth. No account, no subscription, and your finances never leave your Mac.
+A private budgeting app for Mac and Windows. Import files from your bank and cards, and Budget sorts your spending, keeps a monthly budget, finds your subscriptions and estimates your net worth. No account, no subscription, nothing else to install, and your finances never leave your computer.
 
 ## Download
 
-**[Download Budget.dmg](https://github.com/kp-ChE/budget/releases/latest/download/Budget.dmg)** (newest version), or see every version on the [Releases](https://github.com/kp-ChE/budget/releases) page.
+| Your computer | Download the newest version |
+|---|---|
+| Mac with Apple silicon (M1 or newer) | **[Budget-Mac-AppleSilicon.dmg](https://github.com/kp-ChE/budget/releases/latest/download/Budget-Mac-AppleSilicon.dmg)** |
+| Mac with an Intel processor | **[Budget-Mac-Intel.dmg](https://github.com/kp-ChE/budget/releases/latest/download/Budget-Mac-Intel.dmg)** |
+| Windows 10 or 11 | **[Budget-Windows-Setup.exe](https://github.com/kp-ChE/budget/releases/latest/download/Budget-Windows-Setup.exe)** |
 
-Needs macOS 12 or newer, on Apple silicon or Intel.
+Not sure which Mac you have? Choose **Apple menu → About This Mac**: a **Chip** like "Apple M2" means Apple silicon, a **Processor** like "Intel Core i5" means Intel. Macs need macOS 12 or newer. Every version is on the [Releases](https://github.com/kp-ChE/budget/releases) page.
 
 ## Install
 
-1. Open **Budget.dmg** and drag **Budget** onto **Applications**.
-2. Open Budget from Applications.
-3. The first time, macOS says it can't verify the app. That's expected, because Budget isn't sold through Apple. You only do this once:
+**Mac**
+1. Open the .dmg and drag **Budget** onto **Applications**, then open it from Applications.
+2. The first time, macOS says it can't verify the app. That's expected, because Budget isn't sold through Apple. You only do this once:
    - **macOS 15 or newer:** choose **Done**, open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**.
    - **macOS 12 to 14:** Control-click Budget in Applications, choose **Open**, then **Open** again.
+
+**Windows**
+1. Open **Budget-Windows-Setup.exe**.
+2. If you see **"Windows protected your PC"**, choose **More info**, then **Run anyway**. That's expected, because Budget isn't sold through Microsoft.
+3. Budget installs itself, adds shortcuts to the Start menu and desktop, and opens.
 
 ## Help
 
@@ -22,4 +31,4 @@ Needs macOS 12 or newer, on Apple silicon or Intel.
 
 ## Your data
 
-Everything is stored only on your Mac, in `~/Library/Application Support/Budget`, with a daily backup kept for 14 days. The only thing that ever leaves your Mac is stock ticker symbols, to look up prices.
+Everything is stored only on your computer, with a daily backup kept for 14 days. On a Mac that's `~/Library/Application Support/Budget`; on Windows it's `%APPDATA%\Budget`. The only thing that ever leaves your computer is stock ticker symbols, to look up prices.
