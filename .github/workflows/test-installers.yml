@@ -1,0 +1,77 @@
+# Installs each installer from a release on a clean machine, runs the app's built-in self-test,
+# and saves screenshots. Run it from the Actions tab before publishing a draft release.
+name: Test installers
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to test, for example v1.1.0
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-latest
+            dmg: Budget-Mac-AppleSilicon.dmg
+          - runner: macos-15-intel
+            dmg: Budget-Mac-Intel.dmg
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - name: Download installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "${{ inputs.tag }}" --repo "$GITHUB_REPOSITORY" --pattern "${{ matrix.dmg }}"
+      - name: Install
+        run: |
+          hdiutil attach -nobrowse -mountpoint /tmp/budget "${{ matrix.dmg }}"
+          cp -R /tmp/budget/Budget.app /Applications/
+          hdiutil detach /tmp/budget
+          uname -m; sw_vers; lipo -archs /Applications/Budget.app/Contents/MacOS/Budget
+      - name: Run self-test and take screenshots
+        run: |
+          mkdir -p shots data
+          BUDGET_DATA_DIR="$PWD/data" /Applications/Budget.app/Contents/MacOS/Budget --snap "$PWD/shots" dashboard,import,settings,networth | tee shots/log.txt &
+          PID=$!; for i in $(seq 1 120); do kill -0 $PID 2>/dev/null || break; sleep 1; done
+          kill $PID 2>/dev/null || true
+          grep -q '"errors":\[\]' shots/log.txt
+          ls shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.dmg }}
+          path: shots
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - name: Download installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "${{ inputs.tag }}" --repo "$env:GITHUB_REPOSITORY" --pattern "Budget-Windows-Setup.exe"
+      - name: Install
+        run: |
+          Start-Process -Wait -FilePath .\Budget-Windows-Setup.exe -ArgumentList '/S'
+          Get-ChildItem "$env:LOCALAPPDATA\Programs\Budget" | Select-Object Name
+          Test-Path "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Budget.lnk"
+      - name: Run self-test and take screenshots
+        run: |
+          New-Item -ItemType Directory -Force shots, data | Out-Null
+          $env:BUDGET_DATA_DIR = "$PWD\data"
+          $p = Start-Process -PassThru -FilePath "$env:LOCALAPPDATA\Programs\Budget\Budget.exe" -ArgumentList '--snap', "$PWD\shots", 'dashboard,import,settings,networth'
+          if (-not $p.WaitForExit(180000)) { $p.Kill(); throw 'Timed out' }
+          Get-ChildItem shots
+          $r = Get-Content shots\selftest.json -Raw
+          if ($r -notmatch '"errors":\[\]') { throw "Self-test reported errors: $r" }
+          Get-ChildItem data
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Budget-Windows-Setup.exe
+          path: shots
