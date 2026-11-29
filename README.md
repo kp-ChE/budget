@@ -1,6 +1,6 @@
-# Budget
+# Manny
 
-A private budgeting app for Mac and Windows. Import files from your bank and cards, and Budget sorts your spending, keeps a monthly budget, finds your subscriptions and estimates your net worth. No account, no subscription, nothing else to install, and your finances never leave your computer.
+A private budgeting app for Mac and Windows. Import files from your bank and cards, and Manny sorts your spending, keeps a monthly budget, finds your subscriptions and estimates your net worth. No account, no subscription, nothing else to install, and your finances never leave your computer.
 
 ## Download
 
@@ -15,15 +15,15 @@ Not sure which Mac you have? Choose **Apple menu → About This Mac**: a **Chip*
 ## Install
 
 **Mac**
-1. Open the .dmg and drag **Budget** onto **Applications**, then open it from Applications.
-2. The first time, macOS says it can't verify the app. That's expected, because Budget isn't sold through Apple. You only do this once:
+1. Open the .dmg and drag **Manny** onto **Applications**, then open it from Applications.
+2. The first time, macOS says it can't verify the app. That's expected, because Manny isn't sold through Apple. You only do this once:
    - **macOS 15 or newer:** choose **Done**, open **System Settings → Privacy & Security**, scroll down and choose **Open Anyway**.
-   - **macOS 12 to 14:** Control-click Budget in Applications, choose **Open**, then **Open** again.
+   - **macOS 12 to 14:** Control-click Manny in Applications, choose **Open**, then **Open** again.
 
 **Windows**
 1. Open **Budget-Windows-Setup.exe**.
-2. If you see **"Windows protected your PC"**, choose **More info**, then **Run anyway**. That's expected, because Budget isn't sold through Microsoft.
-3. Budget installs itself, adds shortcuts to the Start menu and desktop, and opens.
+2. If you see **"Windows protected your PC"**, choose **More info**, then **Run anyway**. That's expected, because Manny isn't sold through Microsoft.
+3. Manny installs itself, adds shortcuts to the Start menu and desktop, and opens.
 
 ## Help
 
@@ -31,4 +31,6 @@ Not sure which Mac you have? Choose **Apple menu → About This Mac**: a **Chip*
 
 ## Your data
 
-Everything is stored only on your computer, with a daily backup kept for 14 days. On a Mac that's `~/Library/Application Support/Budget`; on Windows it's `%APPDATA%\Budget`. The only thing that ever leaves your computer is stock ticker symbols, to look up prices.
+Everything is stored only on your computer, with a daily backup kept for 14 days. On a Mac that's `~/Library/Application Support/Budget`; on Windows it's `%APPDATA%\Budget`. Your records never leave it. Stock ticker symbols are sent to look up prices. If you use **Ask Manny** (optional, with the free [Ollama](https://ollama.com) app), its models are downloaded, and the search words it writes go to DuckDuckGo or Wikipedia, but only while you have **Web** turned on.
+
+Manny was previously named Budget. Installer file names and the data folder retain their original names so existing downloads and saved finances continue to work.

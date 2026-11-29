@@ -31,13 +31,13 @@ jobs:
       - name: Install
         run: |
           hdiutil attach -nobrowse -mountpoint /tmp/budget "${{ matrix.dmg }}"
-          cp -R /tmp/budget/Budget.app /Applications/
+          cp -R /tmp/budget/Manny.app /Applications/
           hdiutil detach /tmp/budget
-          uname -m; sw_vers; lipo -archs /Applications/Budget.app/Contents/MacOS/Budget
+          uname -m; sw_vers; lipo -archs /Applications/Manny.app/Contents/MacOS/Manny
       - name: Run self-test and take screenshots
         run: |
           mkdir -p shots data
-          BUDGET_DATA_DIR="$PWD/data" /Applications/Budget.app/Contents/MacOS/Budget --snap "$PWD/shots" dashboard,import,settings,networth | tee shots/log.txt &
+          BUDGET_DATA_DIR="$PWD/data" /Applications/Manny.app/Contents/MacOS/Manny --snap "$PWD/shots" dashboard,import,settings,networth | tee shots/log.txt &
           PID=$!; for i in $(seq 1 120); do kill -0 $PID 2>/dev/null || break; sleep 1; done
           kill $PID 2>/dev/null || true
           grep -q '"errors":\[\]' shots/log.txt
@@ -58,13 +58,13 @@ jobs:
       - name: Install
         run: |
           Start-Process -Wait -FilePath .\Budget-Windows-Setup.exe -ArgumentList '/S'
-          Get-ChildItem "$env:LOCALAPPDATA\Programs\Budget" | Select-Object Name
-          Test-Path "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Budget.lnk"
+          Get-ChildItem "$env:LOCALAPPDATA\Programs\Manny" | Select-Object Name
+          Test-Path "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Manny.lnk"
       - name: Run self-test and take screenshots
         run: |
           New-Item -ItemType Directory -Force shots, data | Out-Null
           $env:BUDGET_DATA_DIR = "$PWD\data"
-          $p = Start-Process -PassThru -FilePath "$env:LOCALAPPDATA\Programs\Budget\Budget.exe" -ArgumentList '--snap', "$PWD\shots", 'dashboard,import,settings,networth'
+          $p = Start-Process -PassThru -FilePath "$env:LOCALAPPDATA\Programs\Manny\Manny.exe" -ArgumentList '--snap', "$PWD\shots", 'dashboard,import,settings,networth'
           if (-not $p.WaitForExit(180000)) { $p.Kill(); throw 'Timed out' }
           Get-ChildItem shots
           $r = Get-Content shots\selftest.json -Raw

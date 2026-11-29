@@ -1,6 +1,6 @@
-# Budget: questions and answers
+# Manny: questions and answers
 
-Budget is an app for Mac and Windows for seeing where your money goes. You bring in files from your bank and card, and it sorts your spending, tracks a monthly budget, finds your subscriptions and estimates your net worth. Everything stays on your computer.
+Manny is an app for Mac and Windows for seeing where your money goes. You bring in files from your bank and card, and it sorts your spending, tracks a monthly budget, finds your subscriptions and estimates your net worth. Everything stays on your computer.
 
 **Jump to:** [Installing](#installing) · [Getting started](#getting-started) · [Importing](#importing-your-money) · [Categories and rules](#categories-and-rules) · [Budget](#the-budget) · [Bills and subscriptions](#bills-and-subscriptions) · [Net worth and the future](#net-worth-and-the-future) · [Investments](#investments) · [Your data and privacy](#your-data-and-privacy) · [Updating and removing](#updating-and-removing) · [Problems and bug reports](#when-something-looks-wrong)
 
@@ -24,42 +24,42 @@ Choose **Apple menu → About This Mac**. If it lists a **Chip** such as "Apple 
 
 ### How do I install it on a Mac?
 1. Open the **.dmg** file you downloaded.
-2. Drag **Budget** onto the **Applications** folder in the window that opens.
-3. Eject the Budget disk in Finder's sidebar.
-4. Open Budget from your Applications folder.
+2. Drag **Manny** onto the **Applications** folder in the window that opens.
+3. Eject the Manny disk in Finder's sidebar.
+4. Open Manny from your Applications folder.
 
 ### My Mac says it "can't be opened" or "Apple could not verify" it. What do I do?
-That's expected the first time. Budget isn't sold through Apple, so it isn't notarized, and macOS asks you to confirm you trust it. You only do this once.
+That's expected the first time. Manny isn't sold through Apple, so it isn't notarized, and macOS asks you to confirm you trust it. You only do this once.
 
 **macOS 15 (Sequoia) and newer**
-1. Try to open Budget. When the warning appears, choose **Done** (not Move to Trash).
+1. Try to open Manny. When the warning appears, choose **Done** (not Move to Trash).
 2. Open **System Settings → Privacy & Security**.
-3. Scroll down to the message about Budget and choose **Open Anyway**.
+3. Scroll down to the message about Manny and choose **Open Anyway**.
 4. Confirm with your password or Touch ID, then choose **Open**.
 
 **macOS 12 to 14**
-1. In Applications, Control-click (or right-click) **Budget** and choose **Open**.
+1. In Applications, Control-click (or right-click) **Manny** and choose **Open**.
 2. Choose **Open** again in the warning.
 
 ### My Mac says the app "is damaged and can't be opened."
-This happens if the download was flagged in a way the steps above don't clear. Open **Terminal** and run this, then open Budget again:
+This happens if the download was flagged in a way the steps above don't clear. Open **Terminal** and run this, then open Manny again:
 
 ```
-xattr -dr com.apple.quarantine /Applications/Budget.app
+xattr -dr com.apple.quarantine /Applications/Manny.app
 ```
 
 If it still won't open, check you downloaded the right file for your Mac's chip.
 
 ### How do I install it on Windows?
 1. Open **Budget-Windows-Setup.exe**.
-2. If Windows shows **"Windows protected your PC"**, choose **More info**, then **Run anyway**. This appears because Budget isn't sold through Microsoft. You only see it once.
-3. Budget installs by itself (no administrator password needed) and opens when it's done. It adds Budget to the Start menu and the desktop.
+2. If Windows shows **"Windows protected your PC"**, choose **More info**, then **Run anyway**. This appears because Manny isn't sold through Microsoft. You only see it once.
+3. Manny installs by itself (no administrator password needed) and opens when it's done. It adds Manny to the Start menu and the desktop.
 
 ### Is the Windows version the same as the Mac one?
 Yes. It's the same app with the same pages and features, and your data file works on either. The only differences are the usual ones between a Mac and a PC, like using **Ctrl** where a Mac uses **Command**.
 
 ### Do I need an account, a subscription or an internet connection?
-No account and no subscription, and nothing else to install. The app works offline. The internet is only used to look up stock prices if you track investments.
+No account and no subscription. The app works offline. It only uses the internet to look up stock prices if you track investments, and for the optional extras in **Ask Manny**: downloading its models, and searching the web when you turn **Web** on. Ask Manny also needs the free [Ollama](https://ollama.com) app.
 
 ---
 
@@ -89,7 +89,8 @@ The sidebar is grouped by time:
 | | Auto-sort rules | Rules that set a category or a clean name for matching transactions. |
 | | Import | Bring in files, and remove past imports. |
 | | Settings | Appearance, budget month, backups, and categories. |
-| **Learn** | Library | Short, plain-language articles on budgeting, saving and investing. |
+| **Learn** | Ask Manny | Ask questions about your own money in plain words, with a model that runs on your computer. |
+| | Library | Short, plain-language articles on budgeting, saving and investing, plus notes and files Ask Manny makes for you. |
 
 ### Can I change between light and dark mode?
 Yes: **Settings → Appearance**. **Automatic** follows your Mac or Windows setting.
@@ -243,10 +244,29 @@ Add it under **High-yield savings and cash** with its balance and rate. Interest
 
 ---
 
+## Ask Manny
+
+### What is Ask Manny?
+A chat page where you ask about your own money in plain words, such as "What changed in my spending compared with last month?" It looks up your records to answer and shows each lookup it made. It can also draft a budget, or make a Word, Excel, CSV or Markdown file, and saves it in your Library. It can't change your transactions, budgets or accounts.
+
+### What do I need for it?
+The free [Ollama](https://ollama.com) app, which runs the AI model on your own computer. Install it, then go to **Settings → Manny models** in Manny: it suggests models that fit your computer and downloads them. The models are large (about 2.5 GB to 30 GB), and bigger ones need more memory. The rest of Manny works without any of this.
+
+### Does it send my finances anywhere?
+No. The model runs on your computer, so your questions and records stay there. Only Ollama's model downloads use the internet.
+
+### Can it search the web?
+Yes, when you turn on **Web** under the message box. It turns off again each time the app opens. Manny searches DuckDuckGo, or Wikipedia when DuckDuckGo is busy, with no account or key. Each search shows as a step, and tags under the answer show which parts came from your records, the Library, the web, or the model's general knowledge. The search words go to DuckDuckGo or Wikipedia, and a page it reads is loaded from that site. Manny refuses searches that contain your own amounts, email addresses or account-style numbers, but it can't catch everything, so every search is shown to you.
+
+### Can I talk to it instead of typing?
+Yes. Choose the microphone at the left of the message box. The first time, Manny downloads a speech-to-text model (about 1.6 GB, or about 0.3 GB on a computer without a usable graphics chip). After that, your recording is turned into text on your computer, and nothing is sent until you choose **Send**.
+
+---
+
 ## Your data and privacy
 
 ### Where is my data?
-Only on your computer. Nothing is sent to a server, and there's no account. The only thing that ever leaves your computer is stock ticker symbols, to look up prices.
+Only on your computer. Your records are never sent to a server, and there's no account. What does leave your computer: stock ticker symbols, to look up prices; and, if you use Ask Manny, its model downloads and, only while **Web** is on, the search words it writes. See [Ask Manny](#ask-manny).
 
 - **Mac:** `~/Library/Application Support/Budget/data.json` (in your user folder)
 - **Windows:** `%APPDATA%\Budget\data.json` (paste `%APPDATA%\Budget` into File Explorer's address bar to open it)
@@ -258,7 +278,7 @@ The app keeps one copy per day for the last 14 days, in a `backups` folder next 
 **Settings → Restore a backup**, then pick a backup file. To use one of the automatic daily copies, go to the `backups` folder (see [Where is my data?](#where-is-my-data)).
 
 ### Can I move my data to another computer?
-Yes, even between a Mac and a PC. Save a backup on the old computer, install Budget on the new one, and restore it there.
+Yes, even between a Mac and a PC. Save a backup on the old computer, install Manny on the new one, and restore it there.
 
 ### Can I get my transactions out?
 **Transactions → Export CSV** saves the transactions currently shown, with their categories, notes and tags. It opens in Numbers or Excel.
@@ -272,18 +292,18 @@ Yes, even between a Mac and a PC. Save a backup on the old computer, install Bud
 
 ### How do I update?
 Download the newest installer for your computer from Releases and install it the same way.
-- **Mac:** drag Budget into Applications again and choose **Replace**.
+- **Mac:** drag Manny into Applications again and choose **Replace**.
 - **Windows:** run the new **Budget-Windows-Setup.exe**. It replaces the old version.
 
 Your data lives separately, so it stays exactly as it was. The app doesn't update itself.
 
 ### Which version do I have?
-- **Mac:** in Finder, select Budget in Applications and choose **File → Get Info**.
-- **Windows:** **Settings → Apps → Installed apps**, then find Budget.
+- **Mac:** in Finder, select Manny in Applications and choose **File → Get Info**.
+- **Windows:** **Settings → Apps → Installed apps**, then find Manny.
 
 ### How do I uninstall?
-- **Mac:** drag Budget from Applications to the Trash. To remove your data too, delete the folder `~/Library/Application Support/Budget`.
-- **Windows:** **Settings → Apps → Installed apps → Budget → Uninstall**. To remove your data too, delete the folder `%APPDATA%\Budget`.
+- **Mac:** drag Manny from Applications to the Trash. To remove your data too, delete the folder `~/Library/Application Support/Budget`.
+- **Windows:** **Settings → Apps → Installed apps → Manny → Uninstall**. To remove your data too, delete the folder `%APPDATA%\Budget`.
 
 ## When something looks wrong
 
