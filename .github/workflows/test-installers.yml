@@ -58,13 +58,13 @@ jobs:
       - name: Install
         run: |
           Start-Process -Wait -FilePath .\Budget-Windows-Setup.exe -ArgumentList '/S'
-          Get-ChildItem "$env:LOCALAPPDATA\Programs\Manny" | Select-Object Name
+          Get-ChildItem "$env:LOCALAPPDATA\Programs\budget" | Select-Object Name
           Test-Path "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Manny.lnk"
       - name: Run self-test and take screenshots
         run: |
           New-Item -ItemType Directory -Force shots, data | Out-Null
           $env:BUDGET_DATA_DIR = "$PWD\data"
-          $p = Start-Process -PassThru -FilePath "$env:LOCALAPPDATA\Programs\Manny\Manny.exe" -ArgumentList '--snap', "$PWD\shots", 'dashboard,import,settings,networth'
+          $p = Start-Process -PassThru -FilePath "$env:LOCALAPPDATA\Programs\budget\Manny.exe" -ArgumentList '--snap', "$PWD\shots", 'dashboard,import,settings,networth'
           if (-not $p.WaitForExit(180000)) { $p.Kill(); throw 'Timed out' }
           Get-ChildItem shots
           $r = Get-Content shots\selftest.json -Raw
