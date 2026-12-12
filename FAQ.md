@@ -2,7 +2,7 @@
 
 Manny is an app for Mac and Windows for seeing where your money goes. You bring in files from your bank and card, and it sorts your spending, tracks a monthly budget, finds your subscriptions and estimates your net worth. Everything stays on your computer.
 
-**Jump to:** [Installing](#installing) · [Getting started](#getting-started) · [Importing](#importing-your-money) · [Categories and rules](#categories-and-rules) · [Budget](#the-budget) · [Bills and subscriptions](#bills-and-subscriptions) · [Net worth and the future](#net-worth-and-the-future) · [Investments](#investments) · [Your data and privacy](#your-data-and-privacy) · [Updating and removing](#updating-and-removing) · [Problems and bug reports](#when-something-looks-wrong)
+**Jump to:** [Installing](#installing) · [Getting started](#getting-started) · [Importing](#importing-your-money) · [Categories and rules](#categories-and-rules) · [Budget](#the-budget) · [Bills and subscriptions](#bills-and-subscriptions) · [Shopping list](#shopping-list-and-receipts) · [Net worth and the future](#net-worth-and-the-future) · [Investments](#investments) · [Your data and privacy](#your-data-and-privacy) · [Updating and removing](#updating-and-removing) · [Problems and bug reports](#when-something-looks-wrong)
 
 ---
 
@@ -81,6 +81,7 @@ The sidebar is grouped by time:
 | **Now** | Overview | This month at a glance: safe to spend, where it went, cash flow, spending pace, what's coming up, and anything worth a look. |
 | | Budget | Your monthly limits per category, how much is left, and the 50/30/20 check. |
 | | Bills & subscriptions | Charges that repeat, what they cost a month, and what's due next. |
+| | Shopping list | What to buy and about what it will cost, from prices on receipts you scan. |
 | **Past** | Transactions | Every transaction: search, filter, edit, split, hide or export. |
 | | Reports | Spending by month, savings rate, category heat map, a spending calendar, top merchants and more. |
 | **Future** | Accounts & net worth | What you own and owe, your paycheck, and a year-by-year net worth estimate with what-if sliders. |
@@ -145,7 +146,7 @@ Yes. Open the transaction and split it, for example a Target run that's part gro
 Paying off your card, or moving money to savings, isn't spending: the purchases themselves were already counted. Those go in **Transfer** categories, which are left out of spending and income. The **Transfers with no match** filter on Transactions shows transfers where the other side hasn't been imported yet.
 
 ### What does "Paid back" mean?
-For things someone repays you for, such as work expenses. They aren't counted as spending, and the repaid part of your paycheck isn't counted as income. The Budget page shows which paychecks paid you back.
+For things someone repays you for, such as work expenses. They aren't counted as spending, and the repaid part of your paycheck isn't counted as income. The Budget page shows which paychecks paid you back. A deposit can be part pay and part payback, or all payback.
 
 ### Can I hide a transaction without deleting it?
 Yes. Hidden transactions stay in the list (use the **Hidden** filter to see them) but don't count anywhere.
@@ -167,7 +168,7 @@ On the Overview: your usual income, minus what you've spent so far this budget m
 On **Budget**, choose **Fill in from my last 3 months**, then adjust. **Simple view** hides the detail if you only want the totals.
 
 ### I went over in one category. Can I move money from another?
-Yes. Move money between categories on the Budget page. The move only applies to that month.
+Yes. On the Budget page, choose **Cover** next to the category. You can take money from any flexible or yearly category with some left, but not from fixed costs, because that money is for bills. The move only applies to that month.
 
 ### What are fixed costs?
 Costs you can't change this month, like rent. Tick them and they stay out of the warning colors, so the budget highlights what you *can* change.
@@ -193,6 +194,54 @@ Use the status button beside it. Your choice sticks, even if an old charge would
 
 ### Can I add one it missed?
 Yes, add it by hand on **Bills & subscriptions**.
+
+---
+
+## Shopping list and receipts
+
+### How do I scan a receipt?
+Go to **Shopping list → Scan a receipt** and pick a photo or PDF, or drop it on the page. Manny reads the items and prices, then shows them for you to check before anything is saved. Names you fix are remembered. Lay the receipt flat in good light and fill the picture. For a long one, take a few photos that overlap a little and pick them together, top part first.
+
+### How do I put my weekly or monthly items on the list?
+Open the Shopping list and choose **Add from another list**, or open the weekly or monthly list and choose **Send to Shopping list**. Everything that isn't on the list yet is ticked, so untick what you don't need this time. The items stay on the list they came from.
+
+### Do I have to type in every item?
+No. Under **Add items**, **Groceries** has several hundred common foods and household things, sorted by aisle. Search or browse, and add what you need. They don't come with prices. For anything that isn't there, type its name to make your own.
+
+### How do I change a price?
+Click the price on the list, or **Add price** if there isn't one. You can also change the name, aisle, store, and whether it's priced each or by the pound. **Prices so far** lists every price for that item, so you can fix or remove an old one.
+
+### What are essentials?
+What you always buy, weekly, monthly or quarterly. Add them on the **Shopping list** page, or tell Manny, like "make these my weekly essentials". For something you swap, like "any protein", give it choices and pick one each time. **Start weekly shop** puts the weekly ones on your list, plus any monthly or quarterly ones that are due. The page shows about what they cost a month and how that compares with your usual groceries.
+
+### What does "est." mean next to a price?
+Manny estimated it. A price you enter, or one from a receipt, replaces it.
+
+### What about things sold by the pound?
+If the receipt shows the weight, Manny works out the price per pound. Packaged meat often shows only a total: choose **By the pound** and type the weight from the package. Everything else has a price each.
+
+### Does a receipt count as spending?
+No. Receipts only set prices for the list. Your spending still comes from the files you import, so nothing is counted twice.
+
+### How do I get Manny on my phone?
+It uses [Tailscale](https://tailscale.com), a free app that links your own devices privately. Go to **Settings → Phone**, turn it on and follow the steps. On the phone, open the address it shows, add it to your home screen, open it from there and type the pairing code.
+
+### What can I do on the phone?
+- **Dashboard:** safe to spend, what's left in your budgets, the last 30 days, bills coming up, goals and net worth. Tap a tile for more.
+- **Shopping list:** tick things off, add items, change prices and amounts, and scan receipts.
+- **Goals:** add one, change it, or note money you put in or took out. Linking a goal to an account is done on the computer.
+- **Subscriptions:** a calendar of what's coming up, this month and the next eleven, with or without your bills.
+- **Ask Manny:** ask a question, answered on your computer.
+
+Tap Manny's picture at the top to go back to the Dashboard.
+
+The figures come from your computer and show when they were last updated.
+
+### Does the phone work in a store with no signal?
+Yes. It keeps its own copy of the list and figures. Changes and receipt photos wait on the phone, and sync when it can reach your computer with Manny open and the computer awake.
+
+### What can the phone see?
+The shopping list, item prices and scanned receipts, and summary figures: totals by day and category, budgets, upcoming bills and subscriptions, goals and net worth. It doesn't get your list of transactions. Anyone who can unlock the phone can see those figures. Unpair a phone any time in **Settings → Phone**; it erases the figures the next time it connects.
 
 ---
 
@@ -247,7 +296,19 @@ Add it under **High-yield savings and cash** with its balance and rate. Interest
 ## Ask Manny
 
 ### What is Ask Manny?
-A chat page where you ask about your own money in plain words, such as "What changed in my spending compared with last month?" It looks up your records to answer and shows each lookup it made. It can also draft a budget, or make a Word, Excel, CSV or Markdown file, and saves it in your Library. It can't change your transactions, budgets or accounts.
+A chat page where you ask about your own money in plain words, such as "What changed in my spending compared with last month?" It looks up your records to answer and shows each lookup it made. It can also draft a budget, or make a Word, Excel, CSV or Markdown file, and saves it in your Library. It changes your records only when you ask it to (see below).
+
+### Can Manny change things for me?
+Yes, when you ask. Say "Move the Delta charge to Travel", "Set my dining budget to $250" or "Put $50 toward my trip goal". Each change shows as a card under the answer with an **Undo** button, and **Changes** under the message box lists them all. Transactions from a bank file keep their date, amount and account, and can be hidden but not deleted. Nothing can be changed in an answer that searched the web. It's a small model running on your computer, so check the card to see that it did what you meant.
+
+### Can I see my list or budget while I talk to Manny?
+Yes. Choose **Side panel** under the message box, or a link such as **View shopping list** under an answer. Your data opens on the right and the chat moves left. Rows Manny changes are marked "new", "was 2" or "removed" until your next message. You can tick things off and change amounts there, select a row to edit it, or choose **Undo**. Drag the panel's left edge to resize it. In a small window the panel takes the chat's place; choose **Back to chat** to return.
+
+### What does "Nothing was changed in this answer" mean?
+Manny said it changed something, but nothing was saved. The app already asked it to try again. Ask once more in different words, or make the change yourself.
+
+### Can I read my shopping list out loud?
+Yes. In **Ask Manny**, choose the microphone, say something like "Make a shopping list: two gallons of milk, eggs, two pounds of chicken and bananas", then choose **Send**. Manny puts each item on the list, and it shows up on your phone too. You can also ask it to tick, remove or save lists.
 
 ### What do I need for it?
 The free [Ollama](https://ollama.com) app, which runs the AI model on your own computer. Install it, then go to **Settings → Manny models** in Manny: it suggests models that fit your computer and downloads them. The models are large (about 2.5 GB to 30 GB), and bigger ones need more memory. The rest of Manny works without any of this.
@@ -266,7 +327,7 @@ Yes. Choose the microphone at the left of the message box. The first time, Manny
 ## Your data and privacy
 
 ### Where is my data?
-Only on your computer. Your records are never sent to a server, and there's no account. What does leave your computer: stock ticker symbols, to look up prices; and, if you use Ask Manny, its model downloads and, only while **Web** is on, the search words it writes. See [Ask Manny](#ask-manny).
+Only on your computer. Your records are never sent to a server, and there's no account. What does leave your computer: stock ticker symbols, to look up prices; and, if you use Ask Manny, its model downloads and, only while **Web** is on, the search words it writes. See [Ask Manny](#ask-manny). If you turn on phone access, your shopping list and summary figures go to your own phone over your private Tailscale network.
 
 - **Mac:** `~/Library/Application Support/Budget/data.json` (in your user folder)
 - **Windows:** `%APPDATA%\Budget\data.json` (paste `%APPDATA%\Budget` into File Explorer's address bar to open it)
