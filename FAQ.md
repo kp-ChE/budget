@@ -109,7 +109,7 @@ Go to **Import** and drop the files on the box, or select it to browse. You can 
 ### How do I get my American Express activity?
 1. Sign in at americanexpress.com and open **Statements & Activity**.
 2. Pick a date range and choose **Download**.
-3. Choose **CSV**, and tick **Include all additional transaction details** if it's offered. That brings Amex's own categories along, so more of your spending is sorted for you.
+3. Choose **CSV**, and check **Include all additional transaction details** if it's offered. That brings Amex's own categories along, so more of your spending is sorted for you.
 4. Drop the file on the Import page.
 
 Do this for each card.
@@ -171,13 +171,13 @@ On **Budget**, choose **Fill in from my last 3 months**, then adjust. **Simple v
 Yes. On the Budget page, choose **Cover** next to the category. You can take money from any flexible or yearly category with some left, but not from fixed costs, because that money is for bills. The move only applies to that month.
 
 ### What are fixed costs?
-Costs you can't change this month, like rent. Tick them and they stay out of the warning colors, so the budget highlights what you *can* change.
+Costs you can't change this month, like rent. Check them and they stay out of the warning colors, so the budget highlights what you *can* change.
 
 ### If I change a budget, do past months change too?
 No. A change applies from the month you're viewing onward. Past months keep the budget they had.
 
 ### What is the 50/30/20 check?
-A common guideline: about 50% of take-home pay on needs, 30% on wants and 20% on savings. The Budget page shows how your month compares. It's a guide, not a rule.
+A common guideline: about 50% of take-home pay on needs, 30% on wants and 20% on savings. The Budget page shows how your month compares.
 
 ### Can I keep different versions of my budget?
 Yes. Under **Accounts & net worth → Saved budgets** you can save as many versions as you like and load one later. Loading replaces your current budgets, savings plan, pay and sliders, so save first if you want to keep them.
@@ -203,7 +203,7 @@ Yes, add it by hand on **Bills & subscriptions**.
 Go to **Shopping list → Scan a receipt** and pick a photo or PDF, or drop it on the page. Manny reads the items and prices, then shows them for you to check before anything is saved. Names you fix are remembered. Lay the receipt flat in good light and fill the picture. For a long one, take a few photos that overlap a little and pick them together, top part first.
 
 ### How do I put my weekly or monthly items on the list?
-Open the Shopping list and choose **Add from another list**, or open the weekly or monthly list and choose **Send to Shopping list**. Everything that isn't on the list yet is ticked, so untick what you don't need this time. The items stay on the list they came from.
+Open the Shopping list and choose **Add from another list**, or open the weekly or monthly list and choose **Send to Shopping list**. Everything that isn't on the list yet is checked, so uncheck what you don't need this time. The items stay on the list they came from.
 
 ### Do I have to type in every item?
 No. Under **Add items**, **Groceries** has several hundred common foods and household things, sorted by aisle. Search or browse, and add what you need. They don't come with prices. For anything that isn't there, type its name to make your own.
@@ -228,7 +228,7 @@ It uses [Tailscale](https://tailscale.com), a free app that links your own devic
 
 ### What can I do on the phone?
 - **Dashboard:** safe to spend, what's left in your budgets, the last 30 days, bills coming up, goals and net worth. Tap a tile for more.
-- **Shopping list:** tick things off, add items, change prices and amounts, and scan receipts.
+- **Shopping list:** check things off, add items, change prices and amounts, and scan receipts.
 - **Goals:** add one, change it, or note money you put in or took out. Linking a goal to an account is done on the computer.
 - **Subscriptions:** a calendar of what's coming up, this month and the next eleven, with or without your bills.
 - **Ask Manny:** ask a question, answered on your computer.
@@ -259,7 +259,7 @@ What you own (accounts you add, plus investments on the E*TRADE page) minus what
 > Tax estimates use federal brackets and **Montana** state brackets. If you live somewhere else, take-home pay and the forecast will be off by your state's difference. Your real deposits on the Transactions page are always exact.
 
 ### What is the forecast?
-A year-by-year estimate of your cash, investments and retirement savings, based on your pay, your real spending and the growth rates you choose. Hover over the chart for details. These are estimates, not promises.
+A year-by-year estimate of your cash, investments and retirement savings, based on your pay, your real spending and the growth rates you choose. Hover over the chart for details. Real results will differ, mostly because growth rates do.
 
 ### What do the sliders do?
 They let you try "what if": a raise, more 401(k), spending less in a category, a different return. **What would help most** shows what spending 25% less in each category would add up to. Your real plan doesn't change unless you apply it.
@@ -302,13 +302,13 @@ A chat page where you ask about your own money in plain words, such as "What cha
 Yes, when you ask. Say "Move the Delta charge to Travel", "Set my dining budget to $250" or "Put $50 toward my trip goal". Each change shows as a card under the answer with an **Undo** button, and **Changes** under the message box lists them all. Transactions from a bank file keep their date, amount and account, and can be hidden but not deleted. Nothing can be changed in an answer that searched the web. It's a small model running on your computer, so check the card to see that it did what you meant.
 
 ### Can I see my list or budget while I talk to Manny?
-Yes. Choose **Side panel** under the message box, or a link such as **View shopping list** under an answer. Your data opens on the right and the chat moves left. Rows Manny changes are marked "new", "was 2" or "removed" until your next message. You can tick things off and change amounts there, select a row to edit it, or choose **Undo**. Drag the panel's left edge to resize it. In a small window the panel takes the chat's place; choose **Back to chat** to return.
+Yes. Choose **Side panel** under the message box, or a link such as **View shopping list** under an answer. Your data opens on the right and the chat moves left. Rows Manny changes are marked "new", "was 2" or "removed" until your next message. You can check things off and change amounts there, select a row to edit it, or choose **Undo**. Drag the panel's left edge to resize it. In a small window the panel takes the chat's place; choose **Back to chat** to return.
 
 ### What does "Nothing was changed in this answer" mean?
 Manny said it changed something, but nothing was saved. The app already asked it to try again. Ask once more in different words, or make the change yourself.
 
 ### Can I read my shopping list out loud?
-Yes. In **Ask Manny**, choose the microphone, say something like "Make a shopping list: two gallons of milk, eggs, two pounds of chicken and bananas", then choose **Send**. Manny puts each item on the list, and it shows up on your phone too. You can also ask it to tick, remove or save lists.
+Yes. In **Ask Manny**, choose the microphone, say something like "Make a shopping list: two gallons of milk, eggs, two pounds of chicken and bananas", then choose **Send**. Manny puts each item on the list, and it shows up on your phone too. You can also ask it to check off, remove or save lists.
 
 ### What do I need for it?
 The free [Ollama](https://ollama.com) app, which runs the AI model on your own computer. Install it, then go to **Settings → Manny models** in Manny: it suggests models that fit your computer and downloads them. The models are large (about 2.5 GB to 30 GB), and bigger ones need more memory. The rest of Manny works without any of this.

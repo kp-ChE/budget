@@ -1,6 +1,6 @@
 # Manny
 
-A private budgeting app for Mac and Windows. Import files from your bank and cards, and Manny sorts your spending, keeps a monthly budget, finds your subscriptions and estimates your net worth. No account, no subscription, nothing else to install, and your finances never leave your computer.
+A private budgeting app for Mac and Windows. Import files from your bank and cards, and Manny sorts your spending, keeps a monthly budget, finds your subscriptions and estimates your net worth. It's free, needs no account, and stores your finances on your computer.
 
 ## Download
 
