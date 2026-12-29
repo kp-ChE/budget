@@ -59,7 +59,7 @@ If it still won't open, check you downloaded the right file for your Mac's chip.
 Yes. It's the same app with the same pages and features, and your data file works on either. The only differences are the usual ones between a Mac and a PC, like using **Ctrl** where a Mac uses **Command**.
 
 ### Do I need an account, a subscription or an internet connection?
-No account and no subscription. The app works offline. It only uses the internet to look up stock prices if you track investments, and for the optional extras in **Ask Manny**: downloading its models, and searching the web when you turn **Web** on. Ask Manny also needs the free [Ollama](https://ollama.com) app.
+No account and no subscription. The app works offline. An account is only for sending bug reports straight from Manny, which is optional. It only uses the internet to look up stock prices if you track investments, to send bug reports if you connect it for that, and for the optional extras in **Ask Manny**: downloading its models, and searching the web when you turn **Web** on. Ask Manny also needs the free [Ollama](https://ollama.com) app.
 
 ---
 
@@ -327,7 +327,7 @@ Yes. Choose the microphone at the left of the message box. The first time, Manny
 ## Your data and privacy
 
 ### Where is my data?
-Only on your computer. Your records are never sent to a server, and there's no account. What does leave your computer: stock ticker symbols, to look up prices; and, if you use Ask Manny, its model downloads and, only while **Web** is on, the search words it writes. See [Ask Manny](#ask-manny). If you turn on phone access, your shopping list and summary figures go to your own phone over your private Tailscale network.
+Only on your computer. Your records are never sent to a server, and Manny works without an account. What does leave your computer: stock ticker symbols, to look up prices; bug reports, if you choose to send them; and, if you use Ask Manny, its model downloads and, only while **Web** is on, the search words it writes. See [Ask Manny](#ask-manny). If you turn on phone access, your shopping list and summary figures go to your own phone over your private Tailscale network.
 
 - **Mac:** `~/Library/Application Support/Budget/data.json` (in your user folder)
 - **Windows:** `%APPDATA%\Budget\data.json` (paste `%APPDATA%\Budget` into File Explorer's address bar to open it)
@@ -383,12 +383,15 @@ The app stopped saving to protect your data. Go to **Settings → Restore a back
 ### How do I report a bug?
 1. Choose **Report a bug** at the bottom of the sidebar, on the page where it happened.
 2. Say what you did and what went wrong, and what you expected instead. If the app noticed an error message, you can include it.
-3. Choose **Save report**. Reports are kept on your computer until you send them.
-4. Go to **Settings → Bug reports** and choose **Email reports**. The app saves a file of your reports and opens your mail app with an email ready to send. Attach the file you just saved, then send it.
+3. Choose **Send report**, or **Save report** if Manny isn't connected yet. Saved reports are kept on your computer until you send them.
+
+To send reports straight from Manny, connect the Compass Software account you downloaded it with. In **Settings → Bug reports**, choose **Get a code**, sign in on the page that opens, then type the code in Manny. New reports are then sent as you save them, and the answer shows up under the report. Reports you wrote before that stay on your computer until you choose to send them. The connection can only send bug reports, and **Disconnect** ends it.
+
+Without an account, go to **Settings → Bug reports** and choose **Email reports**. The app saves a file of your reports and opens your mail app with an email ready to send. Attach the file you just saved, then send it.
 
 **Download file** saves the reports without emailing them, if you'd rather send them another way. If no mail app opens, email that file to the address shown in Settings.
 
-A report only holds what you wrote, the page, the app version, your computer's system and any error messages you chose to include. Never your transactions, amounts or accounts.
+A report only holds what you wrote, the page, the app version, your computer's system and any error messages or phone activity you chose to include. Never your transactions, amounts or accounts.
 
 ### Something else?
 Use **Report a bug**, or open an issue on this repository and describe what you saw. Please don't attach your real bank files or screenshots with account numbers.

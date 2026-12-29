@@ -31,6 +31,6 @@ Not sure which Mac you have? Choose **Apple menu → About This Mac**: a **Chip*
 
 ## Your data
 
-Everything is stored only on your computer, with a daily backup kept for 14 days. On a Mac that's `~/Library/Application Support/Budget`; on Windows it's `%APPDATA%\Budget`. Your records never leave it, except that a phone you pair gets your shopping list and summary figures over your own private Tailscale network. Stock ticker symbols are sent to look up prices. If you use **Ask Manny** (optional, with the free [Ollama](https://ollama.com) app), its models are downloaded, and the search words it writes go to DuckDuckGo or Wikipedia, but only while you have **Web** turned on.
+Everything is stored only on your computer, with a daily backup kept for 14 days. On a Mac that's `~/Library/Application Support/Budget`; on Windows it's `%APPDATA%\Budget`. Your records never leave it, except that a phone you pair gets your shopping list and summary figures over your own private Tailscale network. Stock ticker symbols are sent to look up prices, and bug reports are sent if you choose to. If you use **Ask Manny** (optional, with the free [Ollama](https://ollama.com) app), its models are downloaded, and the search words it writes go to DuckDuckGo or Wikipedia, but only while you have **Web** turned on.
 
 Manny was previously named Budget. Installer file names and the data folder retain their original names so existing downloads and saved finances continue to work.
